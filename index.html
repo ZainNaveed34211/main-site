@@ -702,18 +702,22 @@
     var video = card.querySelector("#klzShowreelVideo");
     var overlay = card.querySelector("#klzVideoOverlay");
     overlay.addEventListener("click", function () {
+      video.style.opacity = "1";
       video.controls = true;
       video.play();
       overlay.classList.add("is-playing");
     });
     video.addEventListener("pause", function () {
-      if (!video.seeking) {
+      if (!video.seeking && !video.ended) {
         video.controls = false;
+        video.style.opacity = "0";
         overlay.classList.remove("is-playing");
       }
     });
     video.addEventListener("ended", function () {
       video.controls = false;
+      video.style.opacity = "0";
+      try { video.currentTime = 0; } catch (e) {}
       overlay.classList.remove("is-playing");
     });
 
@@ -740,6 +744,7 @@
     }
     pv.addEventListener("play", function () { player.classList.add("playing"); });
     pv.addEventListener("pause", function () { player.classList.remove("playing"); });
+    pv.addEventListener("ended", function () { player.classList.remove("playing"); try { pv.currentTime = 0; } catch (e) {} });
     if (location.hash === "#klz-ai-section") {
       setTimeout(function () { window.scrollTo(0, section.getBoundingClientRect().top + window.scrollY - 20); }, 300);
     }
