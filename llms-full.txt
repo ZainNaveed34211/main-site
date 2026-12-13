@@ -1,0 +1,38 @@
+# Kluzar — full description
+
+Kluzar is a digital agency and SaaS provider for businesses. Website: https://kluzar.com. Contact: info@kluzar.com, +92 328 5049744 (phone and WhatsApp). Serving Worldwide; no public street address.
+
+## What Kluzar does
+
+Kluzar creates digital products, websites and business-focused digital solutions for companies worldwide. The core offer is a finished, managed website for businesses: Kluzar builds the site, delivers it live with SEO, and manages it ongoing — posting, social visibility and small changes on request — so the business does not have to edit or maintain the site itself. Clients use a dashboard on a monthly plan.
+
+Services include:
+
+- Websites for businesses: design, build, live delivery and SEO.
+- Dashboards: client dashboards and business tools.
+- SEO and social: search visibility and social presence for businesses.
+- AI systems: practical AI features for business websites and workflows.
+- AI videos for brands: custom AI videos tailored for a brand — cinematic, fast and ready for social media. Styles include social ads, promos, product close-ups, brand/factory films and story videos for Reels, TikTok and YouTube Shorts. Fast 48h turnaround. Samples: https://kluzar.com/ai-videos/
+
+## Free tools and content
+
+- Tech tools (https://tech.kluzar.com/): free online tools including a JSON formatter, password generator, QR code generator, regex tester, UUID generator and hash generator. Tools run in the browser.
+- Blog (https://blog.kluzar.com/): articles on SEO, showing up in AI search results, and guides to the free tools.
+- SEO (https://seo.kluzar.com/): SEO checks and tools.
+
+## Key URLs
+
+- Home: https://kluzar.com/
+- Services: https://kluzar.com/services/ and https://services.kluzar.com/
+- Work: https://kluzar.com/work/
+- About: https://kluzar.com/about/
+- FAQ: https://kluzar.com/faq/ and https://faq.kluzar.com/
+- AI videos: https://kluzar.com/ai-videos/
+- Contact: https://contact.kluzar.com/
+- Support: https://support.kluzar.com/
+- Blog: https://blog.kluzar.com/
+- Tech tools: https://tech.kluzar.com/
+
+## Contact
+
+Email info@kluzar.com or message +92 328 5049744 on WhatsApp. Serving Worldwide.

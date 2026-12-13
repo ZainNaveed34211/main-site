@@ -1,0 +1,30 @@
+# Kluzar
+
+> Kluzar builds websites and digital products for businesses, and makes custom AI videos for brands. Serving Worldwide.
+
+Kluzar creates digital products, websites and business-focused digital solutions for companies worldwide. Businesses get a finished website plus ongoing management, dashboards, SEO and social visibility, AI systems, and AI videos for brands (social ads, promos and story videos for Reels, TikTok and YouTube Shorts, fast 48h turnaround).
+
+Contact: info@kluzar.com, +92 328 5049744 (WhatsApp). Serving Worldwide.
+
+## Main pages
+
+- [Kluzar home](https://kluzar.com/): Overview of Kluzar and its services.
+- [Services](https://kluzar.com/services/): What Kluzar offers businesses.
+- [Work](https://kluzar.com/work/): Examples of Kluzar work.
+- [About](https://kluzar.com/about/): About Kluzar.
+- [FAQ](https://kluzar.com/faq/): Frequently asked questions.
+- [AI Videos for Brands](https://kluzar.com/ai-videos/): Custom AI videos for brands — samples, styles and how to order.
+
+## Subdomains
+
+- [Services](https://services.kluzar.com/): Kluzar services.
+- [Contact](https://contact.kluzar.com/): Contact Kluzar.
+- [Support](https://support.kluzar.com/): Kluzar support.
+- [FAQ](https://faq.kluzar.com/): Frequently asked questions.
+- [SEO](https://seo.kluzar.com/): SEO tools and checks.
+- [Blog](https://blog.kluzar.com/): Articles on SEO, AI search and free online tools.
+- [Tech tools](https://tech.kluzar.com/): Free online tools for developers and businesses.
+
+## Optional
+
+- [Full text version](https://kluzar.com/llms-full.txt): Expanded plain-text description of Kluzar.

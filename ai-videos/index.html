@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Videos for Brands | Kluzar</title>
+<meta name="description" content="Custom AI videos for brands — cinematic, fast and ready for social media. Social ads, promos and story videos with same-day delivery.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;
+    background:
+      radial-gradient(1000px 520px at 85% -5%,rgba(124,58,237,.45),transparent 65%),
+      radial-gradient(800px 480px at -10% 30%,rgba(88,28,180,.35),transparent 65%),
+      linear-gradient(180deg,#1d0836 0%,#240e47 45%,#170a2e 100%);
+    min-height:100vh}
+  header{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;max-width:1140px;margin:0 auto}
+  header .brand{font-weight:800;font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
+  header nav a{color:rgba(237,233,255,.85);text-decoration:none;margin-left:22px;font-size:15px}
+  header nav a:hover{color:#fff}
+  main{max-width:1140px;margin:0 auto;padding:28px 28px 72px}
+  .pill{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:#f3e8ff;background:rgba(167,139,250,.2);border:1px solid rgba(196,160,255,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);margin-bottom:20px}
+  h1{font-size:clamp(36px,5.5vw,56px);line-height:1.05;margin:0 0 16px;font-weight:800;letter-spacing:-.01em}
+  h1 .grad{background:linear-gradient(92deg,#c4b5fd,#a78bfa 45%,#7c5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:18px;line-height:1.55;color:rgba(233,213,255,.88);max-width:660px;margin:0 0 14px}
+  .meta-line{font-size:13px;color:rgba(237,233,255,.75);margin:0 0 44px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .sample{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(196,160,255,.28);border-radius:18px;overflow:hidden;box-shadow:0 26px 55px rgba(8,3,22,.5),inset 0 1px 0 rgba(255,255,255,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .frame{position:relative;aspect-ratio:9/16;background:#0d0718;cursor:pointer}
+  .frame video{width:100%;height:100%;object-fit:cover;display:block}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,transparent 50%,rgba(10,5,24,.55));transition:opacity .25s}
+  .play span{width:62px;height:62px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(18,8,38,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 10px 30px rgba(8,3,22,.55);display:flex;align-items:center;justify-content:center;transition:transform .2s ease,background .2s ease}
+  .frame:hover .play span{transform:scale(1.08);background:rgba(60,30,110,.7)}
+  .play svg{margin-left:4px}
+  .frame.playing .play{opacity:0;pointer-events:none}
+  .strip{position:absolute;left:0;right:0;bottom:0;padding:7px 12px;font-size:11px;font-weight:600;color:#fff;background:rgba(10,5,24,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:opacity .25s}
+  .frame.playing .strip{opacity:0;pointer-events:none}
+  .meta{padding:18px 20px 20px}
+  .tag{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.06em;color:#f3e8ff;background:rgba(167,139,250,.2);border:1px solid rgba(196,160,255,.42);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+  .meta h2{font-size:18px;margin:0 0 7px}
+  .meta p{font-size:14px;line-height:1.55;color:rgba(233,213,255,.82);margin:0}
+  .cta{margin-top:56px;background:linear-gradient(135deg,rgba(96,58,160,.55),rgba(40,20,80,.75));border:1px solid rgba(196,160,255,.38);border-radius:18px;padding:42px 36px;text-align:center;box-shadow:0 26px 55px rgba(8,3,22,.5),inset 0 1px 0 rgba(255,255,255,.16);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .cta h2{margin:0 0 10px;font-size:30px}
+  .cta p{margin:0 auto 24px;color:rgba(233,213,255,.9);max-width:540px;line-height:1.55}
+  .cta .actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;align-items:center}
+  .cta a.wa{display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#fff;font-weight:600;text-decoration:none;padding:13px 24px;border-radius:10px;box-shadow:0 6px 20px rgba(37,211,102,.4)}
+  .cta a.wa:hover{background:#20bd5a}
+  .cta a.mail{display:inline-flex;align-items:center;color:#fff;font-weight:600;text-decoration:none;padding:13px 6px}
+  .cta a.mail:hover{opacity:.75}
+  footer{max-width:1140px;margin:0 auto;padding:26px 28px 42px;color:rgba(233,213,255,.65);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){header nav{display:none}main{padding:16px 18px 52px}.grid{grid-template-columns:1fr}.cta{padding:30px 20px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Kluzar</a>
+  <nav>
+    <a href="https://kluzar.com/">Home</a>
+    <a href="https://kluzar.com/services/">Services</a>
+    <a href="https://kluzar.com/work/">Work</a>
+    <a href="https://kluzar.com/faq/">FAQ</a>
+    <a href="https://contact.kluzar.com/">Contact us</a>
+  </nav>
+</header>
+<main>
+  <span class="pill">&#128293; HOT SERVICE &middot; AI VIDEO CREATION</span>
+  <h1>AI Videos <span class="grad">for Brands</span></h1>
+  <p class="sub">Custom AI videos tailored for your brand — cinematic, fast and ready for social media. We make every kind of video: social ads, promos and stories.</p>
+  <p class="meta-line">&#9889; Same-Day Delivery &nbsp;&bull;&nbsp; &#127916; Social Ads &amp; Promos</p>
+
+  <div class="grid">
+    <article class="sample">
+      <div class="frame" data-frame>
+        <video src="/assets/card-loop.mp4" poster="/assets/card-poster.jpg" preload="none" playsinline></video>
+        <div class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="strip">&#9654; Watch Demo &bull; Fast Delivery</div>
+      </div>
+      <div class="meta">
+        <span class="tag">SAMPLE &middot; HOMEPAGE FILM</span>
+        <h2>Main-page film</h2>
+        <p>The film featured on our homepage — a cinematic brand piece made to stop the scroll and sell the story in seconds.</p>
+      </div>
+    </article>
+
+    <article class="sample">
+      <div class="frame" data-frame>
+        <video src="/assets/sample-story.mp4" poster="/assets/sample-story.jpg" preload="none" playsinline></video>
+        <div class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="strip">&#9654; Watch Demo &bull; Fast Delivery</div>
+      </div>
+      <div class="meta">
+        <span class="tag">SAMPLE &middot; STORY</span>
+        <h2>Story / horror twist</h2>
+        <p>A short story built for Reels, TikTok and Shorts — hook first, twist at the end, made to be rewatched and shared.</p>
+      </div>
+    </article>
+
+    <article class="sample">
+      <div class="frame" data-frame>
+        <video src="/assets/sample-brand.mp4" poster="/assets/sample-brand.jpg" preload="none" playsinline></video>
+        <div class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="strip">&#9654; Watch Demo &bull; Fast Delivery</div>
+      </div>
+      <div class="meta">
+        <span class="tag">SAMPLE &middot; BRAND FILM</span>
+        <h2>Infinitumboxing — brand film</h2>
+        <p>Behind-the-scenes brand storytelling for a boxing brand — the people and the process behind the product, in a cinematic vertical cut.</p>
+      </div>
+    </article>
+  </div>
+
+  <section class="cta">
+    <h2>Get a video for your brand</h2>
+    <p>Tell us about your product and where the video will run. We will come back with a concept — same-day delivery once we start, and if it runs late, within 24 to 48 hours.</p>
+    <div class="actions">
+      <a class="wa" href="https://wa.me/923285049744" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="mail" href="mailto:info@kluzar.com">info@kluzar.com</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>&copy; 2026 Kluzar. All rights reserved.</span>
+  <span>Serving Worldwide</span>
+</footer>
+<script>
+document.addEventListener("click", function (e) {
+  var frame = e.target && e.target.closest ? e.target.closest("[data-frame]") : null;
+  if (!frame) return;
+  var v = frame.querySelector("video");
+  if (!v) return;
+  if (v.paused) {
+    document.querySelectorAll("[data-frame] video").forEach(function (o) { if (o !== v) o.pause(); });
+    v.muted = false;
+    v.controls = true;
+    v.play();
+    frame.classList.add("playing");
+  }
+});
+document.querySelectorAll("[data-frame] video").forEach(function (v) {
+  v.addEventListener("pause", function () { v.closest("[data-frame]").classList.remove("playing"); });
+  v.addEventListener("play", function () { v.closest("[data-frame]").classList.add("playing"); });
+});
+</script>
+</body>
+</html>
