@@ -504,7 +504,7 @@
 
   var css = `
 .klz-top-banner,.klz-top-banner *,.klz-ai-card,.klz-ai-card *,.klz-ai-section,.klz-ai-section *{box-sizing:border-box}
-#main .framer-1uf0h7u-container{top:var(--klz-bar-h,0px)!important;transition:top .55s cubic-bezier(.22,.9,.3,1)}
+#main .framer-1uf0h7u-container{top:var(--klz-bar-h,46px)!important;transition:top .55s cubic-bezier(.22,.9,.3,1)}
 .klz-top-banner{position:fixed;top:0;left:0;right:0;width:100%;background:linear-gradient(90deg,#1d0836 0%,#2e0f50 55%,#3d1469 100%);border-bottom:1px solid rgba(196,160,255,.25);color:#fff;padding:9px 42px 9px 16px;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;z-index:9999;transform:translateY(-110%);transition:transform .55s cubic-bezier(.22,.9,.3,1),opacity .25s ease}
 .klz-top-banner.klz-in{transform:translateY(0)}
 .klz-top-banner.is-hidden{display:none}
@@ -544,8 +544,9 @@
 .klz-ai-section .klz-ai-card__badge{margin-bottom:18px}
 .klz-ai-section h2{margin:0 0 12px;font-size:clamp(32px,4.5vw,48px);line-height:1.1;color:#fff;font-weight:800}
 .klz-ai-section p{margin:0 auto 36px;max-width:620px;font-size:17px;line-height:1.55;color:rgba(233,213,255,.88)}
-.klz-ai-section .klz-player{position:relative;max-width:960px;margin:0 auto;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0d0718 url(/assets/sample-story.jpg) center/contain no-repeat;border:1px solid rgba(168,85,247,.42);box-shadow:0 30px 70px rgba(0,0,0,.45);cursor:pointer}
-.klz-ai-section .klz-player video{height:100%;aspect-ratio:9/16;object-fit:cover;display:block;margin:0 auto}
+.klz-ai-section .klz-player{position:relative;max-width:960px;margin:0 auto;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#0d0718 center/contain no-repeat;border:1px solid rgba(168,85,247,.42);box-shadow:0 30px 70px rgba(0,0,0,.45);cursor:pointer}
+.klz-ai-section .klz-player video{height:100%;aspect-ratio:9/16;object-fit:cover;display:block;margin:0 auto;opacity:0;transition:opacity .3s}
+.klz-ai-section .klz-player.playing video{opacity:1}
 .klz-ai-section .klz-play{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;color:#fff;background:linear-gradient(180deg,rgba(22,12,38,.05),rgba(13,7,24,.55));transition:opacity .25s}
 .klz-ai-section .klz-play span{width:76px;height:76px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(124,58,237,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(139,92,246,.65)}
 .klz-ai-section .klz-play em{font-style:normal;font-weight:600;font-size:15px}
@@ -553,7 +554,18 @@
 .klz-ai-section .klz-actions{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
 .klz-ai-section .klz-btn-wa{font-size:15px;padding:13px 24px}
 .klz-ai-section .klz-btn-secondary{font-size:14px;padding:13px 20px;border:1px solid rgba(255,255,255,.22);border-radius:10px;background:rgba(255,255,255,.06)}
+@media (min-width:641px) and (max-height:900px){
+[data-framer-name="Section - Hero"].klz-hero-grow [data-framer-name="Section-Hero"]{padding-top:106px;padding-bottom:24px}
+[data-framer-name="Section - Hero"].klz-hero-grow [data-framer-name="Content"]{padding-top:26px!important;gap:18px!important}
+.klz-ai-card{margin-top:16px;padding:14px 16px;gap:12px}
+.klz-ai-card__badge{margin-bottom:7px}
+.klz-ai-card__title{font-size:19px;margin-bottom:4px}
+.klz-ai-card__desc{margin-bottom:10px}
+.klz-ai-card__actions{margin-bottom:9px}
+.klz-ai-card__media{margin-top:16px}
+}
 @media (max-width:640px){
+#main .framer-1uf0h7u-container{top:var(--klz-bar-h,64px)!important}
 .klz-top-banner{padding:8px 40px 8px 12px}
 .klz-top-banner__inner{gap:8px}
 .klz-top-banner__text{font-size:12px;text-align:center}
@@ -620,7 +632,7 @@
       '<h2>AI Videos for Brands</h2>' +
       '<p>Custom AI videos tailored for your brand — cinematic, fast and ready for social media. Social ads, promos and stories, with same-day delivery.</p>' +
       '<div class="klz-player" data-klz-player>' +
-        '<video src="/assets/sample-story.mp4" poster="/assets/sample-story.jpg" preload="none" playsinline controls aria-label="Sample AI video"></video>' +
+        '<video data-src="/assets/sample-story.mp4" poster="/assets/sample-story.jpg" preload="none" playsinline controls aria-label="Sample AI video"></video>' +
         '<div class="klz-play"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span><em>Watch a sample</em></div>' +
       '</div>' +
       '<div class="klz-actions">' +
@@ -646,10 +658,15 @@
     return r.width > 0 && r.height > 0 && getComputedStyle(el).display !== "none" && getComputedStyle(el).visibility !== "hidden";
   }
 
+  var style = document.createElement("style");
+  style.textContent = css;
+  (document.head || document.documentElement).appendChild(style);
+  document.addEventListener("DOMContentLoaded", function () {
+    var hero = document.querySelector('[data-framer-name="Section - Hero"]');
+    if (hero) hero.classList.add("klz-hero-grow");
+  });
+
   function build() {
-    var style = document.createElement("style");
-    style.textContent = css;
-    document.head.appendChild(style);
 
     if (!dismissed()) {
       var banner = fromHTML(bannerHTML);
@@ -707,8 +724,20 @@
     var pv = section.querySelector("video");
     var player = section.querySelector("[data-klz-player]");
     player.addEventListener("click", function () {
+      if (!pv.src && pv.dataset.src) pv.src = pv.dataset.src;
       if (pv.paused) { pv.muted = false; pv.play(); }
     });
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) {
+          player.style.backgroundImage = "url(/assets/sample-story.jpg)";
+          io.disconnect();
+        }
+      }, { rootMargin: "600px" });
+      io.observe(player);
+    } else {
+      player.style.backgroundImage = "url(/assets/sample-story.jpg)";
+    }
     pv.addEventListener("play", function () { player.classList.add("playing"); });
     pv.addEventListener("pause", function () { player.classList.remove("playing"); });
     if (location.hash === "#klz-ai-section") {
