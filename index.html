@@ -630,10 +630,10 @@
     '</section>';
 
   function dismissed() {
-    try { return localStorage.getItem(BAR_KEY) === "1"; } catch (e) { return false; }
+    try { localStorage.removeItem(BAR_KEY); } catch (e) {} return false;
   }
   function remember() {
-    try { localStorage.setItem(BAR_KEY, "1"); } catch (e) {}
+    
   }
   function fromHTML(html) {
     var t = document.createElement("template");
