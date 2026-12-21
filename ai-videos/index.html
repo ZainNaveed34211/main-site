@@ -29,10 +29,10 @@
   h1 .grad{background:linear-gradient(92deg,#1d6ff2 0%,#00a3ff 38%,#ff7a18 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
   .sub{font-size:19px;line-height:1.55;color:#55555f;max-width:640px;margin:0 0 16px}
   .meta-line{font-size:14px;font-weight:600;color:#14141a;margin:0 0 52px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
   .sample{background:#fff;border:1px solid #e7e7ec;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(20,18,40,.06)}
   .sample.feature{grid-column:1/-1;display:grid;grid-template-columns:1.55fr 1fr}
-  .frame{position:relative;aspect-ratio:9/14;background:#e9e9ee center/cover no-repeat;cursor:pointer}
+  .frame{position:relative;aspect-ratio:9/16;background:#e9e9ee center/cover no-repeat;cursor:pointer}
   .feature .frame{aspect-ratio:auto;min-height:380px}
   .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .3s}
   .frame.playing video{opacity:1}
@@ -43,12 +43,12 @@
   .frame.playing .play{opacity:0;pointer-events:none}
   .strip{position:absolute;left:14px;bottom:14px;padding:6px 12px;border-radius:999px;font-size:11px;font-weight:600;color:#fff;background:rgba(16,12,32,.72);transition:opacity .25s}
   .frame.playing .strip{opacity:0;pointer-events:none}
-  .meta{padding:24px 26px 28px}
+  .meta{padding:18px 18px 20px}
   .feature .meta{display:flex;flex-direction:column;justify-content:center;padding:36px 40px}
   .tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.07em;color:#1d6ff2;background:#e8f2ff;border-radius:999px;padding:4px 11px;margin-bottom:14px;align-self:flex-start}
-  .meta h2{font-size:21px;margin:0 0 9px;letter-spacing:-.01em;color:#14141a}
+  .meta h2{font-size:17px;margin:0 0 9px;letter-spacing:-.01em;color:#14141a}
   .feature .meta h2{font-size:28px}
-  .meta p{font-size:15px;line-height:1.6;color:#5b5b66;margin:0}
+  .meta p{font-size:13.5px;line-height:1.6;color:#5b5b66;margin:0}
   .cta{margin-top:64px;background:#14101f;border-radius:24px;padding:56px 40px;text-align:center;color:#fff}
   .cta h2{margin:0 0 12px;font-size:clamp(26px,4vw,36px);letter-spacing:-.02em}
   .cta p{margin:0 auto 28px;color:rgba(255,255,255,.72);max-width:540px;line-height:1.6;font-size:16px}
@@ -59,10 +59,10 @@
   .cta a.mail:hover{opacity:.75}
   footer{max-width:1160px;margin:0 auto;padding:28px;color:#8a8a94;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid #e7e7ec}
   @media (max-width:820px){
-    .grid{grid-template-columns:1fr}
+    .grid{grid-template-columns:1fr 1fr;gap:14px}
     .sample.feature{grid-template-columns:1fr}
     .feature .frame{aspect-ratio:16/9;min-height:0}
-    .feature .meta{padding:24px 26px 28px}
+    .feature .meta{padding:18px 18px 20px}
   }
   @media (max-width:640px){header nav{display:none}main{padding:24px 18px 56px}.cta{padding:40px 22px}}
 
@@ -130,6 +130,31 @@
         <p>Behind-the-scenes brand storytelling for a boxing brand — the people and the process behind the product, in a cinematic vertical cut.</p>
       </div>
     </article>
+    <article class="sample">
+      <div class="frame" data-frame style="background-image:url(/assets/sample-fear-drop.jpg)">
+        <video data-src="/assets/sample-fear-drop.mp4" poster="/assets/sample-fear-drop.jpg" preload="none" playsinline></video>
+        <div class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#14101f"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="strip">&#9654; Watch Demo &bull; Fast Delivery</div>
+      </div>
+      <div class="meta">
+        <span class="tag">FREE SAMPLE &middot; CLOTHING AD</span>
+        <h2>FEAR — clothing drop</h2>
+        <p>A free sample demo for a clothing drop — neon street mood, product first, made for Reels and Shorts. Sample work, not a paid client project.</p>
+      </div>
+    </article>
+
+    <article class="sample">
+      <div class="frame" data-frame style="background-image:url(/assets/sample-fear-hoodie.jpg)">
+        <video data-src="/assets/sample-fear-hoodie.mp4" poster="/assets/sample-fear-hoodie.jpg" preload="none" playsinline></video>
+        <div class="play"><span><svg width="22" height="22" viewBox="0 0 24 24" fill="#14101f"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="strip">&#9654; Watch Demo &bull; Fast Delivery</div>
+      </div>
+      <div class="meta">
+        <span class="tag">FREE SAMPLE &middot; FASHION FILM</span>
+        <h2>FEAR — hoodie film</h2>
+        <p>A free sample demo built around one hoodie — dark studio light and a slow reveal of the back print. Sample work, not a paid client project.</p>
+      </div>
+    </article>
   </div>
 
 
@@ -158,7 +183,7 @@
     <h3>What does an AI video cost?</h3>
     <p>Price depends on the video — its length, format and how much custom work the concept needs — so it is quoted on your enquiry before any work starts. Send us the product and where the video will run through <a href="https://contact.kluzar.com/">contact.kluzar.com</a> or WhatsApp, and you will get the concept and the price together, with nothing to pay to ask.</p>
     <h3>Can the video use my own product and branding?</h3>
-    <p>Yes — that is the default. Videos are made for your brand, using your product, logo and colours where you provide them. The samples on this page are Kluzar's own homepage film and portfolio pieces, shown so you can judge the style before you enquire.</p>
+    <p>Yes — that is the default. Videos are made for your brand, using your product, logo and colours where you provide them. The samples on this page are Kluzar's own homepage film and portfolio pieces — including the two FEAR clothing demos, which are free sample work, not paid client projects — shown so you can judge the style before you enquire.</p>
     <h3>Where can I use the finished video?</h3>
     <p>Wherever the agreed use covers — typically your social profiles, ads and website. Tell us where the video will run when you enquire, so the format, length and usage are agreed up front rather than sorted out afterwards.</p>
     <p>AI videos sit alongside Kluzar's wider work for businesses: <a href="https://kluzar.com/services/">websites, dashboards, SEO and social management</a>. If you are deciding between a video and a website first, the <a href="https://kluzar.com/faq/">FAQ page</a> explains how projects start, and the <a href="https://kluzar.com/work/">work page</a> shows what we have built.</p>
